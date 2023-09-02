@@ -2,9 +2,9 @@
 Ensure you are whitelisted on the Nucleoid build server to get started.
 
 ## Create and Join Your Map World:
- Create a map world for BlockHunt using `/map open blockhunt:id`, replacing id with your chosen map name and keeping the `blockhunt:` prefix for consistency.
+ Create a map world for BlockHunt using `/map open blockhunt:<name>`, replacing <name> with your chosen map name and keeping the `blockhunt:` prefix for consistency.
 
-Join your newly created map world with `/map join blockhunt:id`.
+Join your newly created map world with `/map join blockhunt:<name>`.
 
 ## Utilize Essential Tools:
 - [World Edit](https://github.com/EngineHub/WorldEdit): is a powerful world editing tool for precise modifications.
