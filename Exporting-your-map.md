@@ -25,8 +25,8 @@ Regions are what the game use to setup know of specific areas your map may look 
   
   `animation_seeker_play`
 
-  `animation_seeker_f%n`
- > Replace %n with the number of the frame you want. Create as many instances of frames as you need, make sure to increment their numbers.
+  `animation_seeker_f<number>`
+ > Replace <number> with the number of the frame you want. Create as many instances of frames as you need, make sure to increment their numbers.
 
   `animation_seeker_settings` _(optional)_
 
