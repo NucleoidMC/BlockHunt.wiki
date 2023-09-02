@@ -1,6 +1,6 @@
 # BlockHunt
-## [Homepage](https://github.com/NucleoidMC/BlockHunt/wiki/Homepage)
- - [Gameplay](https://github.com/NucleoidMC/BlockHunt/wiki/Homepage#gameplay)
+## [Homepage](https://github.com/NucleoidMC/BlockHunt/wiki/)
+ - [Gameplay](https://github.com/NucleoidMC/BlockHunt/wiki/#gameplay)
 
 ## Contributing
 ### Build Contributing
