@@ -36,7 +36,7 @@ If you'd like to create your animations use the following guide.
 
 Now that you've created the required regions for your map to work, you're ready to export.
 
-Inside of the build server use `/map export blockhunt:id` again replacing id with your map name.
+Inside of the build server use `/map export blockhunt:<name>` again replacing <name> with your map name.
 
 Then you'll be able to find your map exported as a NBT file [here](https://build.nucleoid.xyz/nucleoid_creator_tools/export/blockhunt/map_templates/)!
 
