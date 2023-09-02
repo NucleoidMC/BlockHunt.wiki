@@ -20,6 +20,7 @@ Region animations are a useful way for you, the map maker to implement unique an
    * Possible options
     
      * `startTime <option1> <option2>` _(Integer)_
+
      Start time will hold how many seconds and or minutes will your animation start playing. You can use `m:<minutes>` and or `s:<seconds>` to set your needed start time. Not both options are needed.
     
      By default this is set to 0 seconds from the starting time
